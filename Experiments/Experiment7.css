@@ -1,0 +1,29 @@
+.header {
+    display: block;
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+}
+
+.nav1 a {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: lightblue;
+    text-decoration: none;
+    color: black;
+}
+
+.nav2 a {
+    float: left;
+    display: inline;
+    padding: 5px 10px;
+    background-color: lightgreen;
+    text-decoration: none;
+    color: black;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+.clear {
+    clear: both;
+}
